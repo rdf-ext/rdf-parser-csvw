@@ -7,10 +7,8 @@ import rdf from 'rdf-ext'
 import CsvwParser from '../index.js'
 
 const blackList = new Set([
-  '006',
   '007',
   '009',
-  '011',
   '012',
   '016',
   '017'
